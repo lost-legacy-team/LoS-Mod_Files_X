@@ -313,3 +313,7 @@ WriteVirtualBytes(0x824EAF10|"3D 20 82 09 39 29 AC 0C 91 21 00 60")
 -- lwz r10,0x60(r1)
 WriteVirtualBytes(0x824EAF54|"81410060")
 WriteVirtualBytes(0x824EAF84|"81410060")
+
+--Fixed Water Sliding Sound (Hyper, Fixes the water sliding sound not playing)
+
+WriteVirtualBytes(0x8200EF40|"00")
