@@ -63,9 +63,11 @@ For general, extra information on setting up SONIC THE HEDGEHOG mods, check the 
 - [Skyth](https://github.com/blueskythlikesclouds) - Various Tools
 - [Hyper],[Radfordhound] and [Knuxfan24] -Sonic '06 Glvl Converter
 
-### PS3 Version Announcements
+### PS3 Version and Recomp Announcements
 
-- The PS3 version has been cancelled, do not ask about a PS3 version, it's not going to happen. 
+- An official version of LoS for PS3 is not in the works and likely will not be. An unofficial port of the mod's pre-physics version by Lucina814 is available on Gamebanana here: https://gamebanana.com/wips/105878
+
+- LoS is not available for Marathon Recomp at this time due to Recomp lacking code modding used to make the DLL and Physics mod work. When that becomes available, LoS and Physics also will.
 
 ### DISCLAIMER
 
